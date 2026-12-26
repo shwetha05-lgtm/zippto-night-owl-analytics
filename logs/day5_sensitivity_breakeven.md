@@ -28,3 +28,5 @@
 | SHYD02     |   896.00 |      848.00 |       -68,825.49 |
 | SGUR02     |   921.00 |      878.00 |       -66,585.07 |
 | SHYD01     |   922.00 |      878.00 |       -66,298.94 |
+## Scope Note — Store-Night Count
+- Day 4 charged `912` store-nights (`2,097,600.00` INR fixed night cost) using the `stores.csv` night-enabled flag filter. Day 5 counts `1,596` unique `(store_id, order_date_ist)` pairs across the entire post-launch night order slice regardless of the night-enabled flag to evaluate break-even across all active store-nights.
